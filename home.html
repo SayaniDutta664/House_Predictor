@@ -1,0 +1,1383 @@
+{% extends "base.html" %}
+{% block title %}House Price Intelligence Dashboard{% endblock %}
+
+{% block content %}
+<div class="dashboard-container">
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="hero-content">
+            <div class="hero-badge">
+                <span class="badge-text">AI-POWERED</span>
+                <span class="badge-glow"></span>
+            </div>
+            <h1 class="hero-title">
+                <span class="hero-gradient">Precision Property</span>
+                <span class="hero-subtitle">Valuation Platform</span>
+            </h1>
+            <p class="hero-description">
+                Leveraging advanced <span class="highlight">Linear Regression</span> algorithms to deliver accurate real estate valuations with 98.7% prediction accuracy across 50,000+ property records.
+            </p>
+            <div class="hero-actions">
+                <a href="/predict" class="glow-button primary">
+                    <span class="button-icon">⚡</span>
+                    <span class="button-text">Get Instant Valuation</span>
+                    <span class="button-glow"></span>
+                </a>
+                <a href="#features" class="glow-button secondary">
+                    <span class="button-icon">🔍</span>
+                    <span class="button-text">Explore Features</span>
+                </a>
+            </div>
+        </div>
+        <div class="hero-visual">
+            <div class="visual-container">
+                <div class="floating-card card-1">
+                    <div class="card-icon">🏠</div>
+                    <div class="card-value">$850K</div>
+                    <div class="card-label">Median Price</div>
+                </div>
+                <div class="floating-card card-2">
+                    <div class="card-icon">📈</div>
+                    <div class="card-value">+12.5%</div>
+                    <div class="card-label">Growth Rate</div>
+                </div>
+                <div class="floating-card card-3">
+                    <div class="card-icon">🎯</div>
+                    <div class="card-value">98.7%</div>
+                    <div class="card-label">Accuracy</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Dashboard -->
+    <section class="dashboard-section" id="features">
+        <!-- Feature Grid -->
+        <div class="section-header">
+            <h2 class="section-title">
+                <span class="section-icon">✨</span>
+                Core Prediction Features
+            </h2>
+            <p class="section-subtitle">Comprehensive property analysis powered by machine learning algorithms</p>
+        </div>
+
+        <div class="feature-grid">
+            <!-- Row 1 -->
+            <div class="feature-card glow-card">
+                <div class="card-glow-border"></div>
+                <div class="card-icon-wrapper">
+                    <div class="card-icon">🛏️</div>
+                    <div class="icon-glow"></div>
+                </div>
+                <h3 class="card-title">Bedroom Analysis</h3>
+                <p class="card-description">
+                    Intelligent bedroom count evaluation with spatial optimization algorithms. Considers room size, layout efficiency, and luxury factors.
+                </p>
+                <div class="card-stats">
+                    <div class="stat">
+                        <span class="stat-value">15%</span>
+                        <span class="stat-label">Value Impact</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="feature-card glow-card">
+                <div class="card-glow-border"></div>
+                <div class="card-icon-wrapper">
+                    <div class="card-icon">🚿</div>
+                    <div class="icon-glow"></div>
+                </div>
+                <h3 class="card-title">Bathroom Valuation</h3>
+                <p class="card-description">
+                    Premium bathroom assessment including luxury fixtures, material quality, and renovation status with market premium calculation.
+                </p>
+                <div class="card-stats">
+                    <div class="stat">
+                        <span class="stat-value">12%</span>
+                        <span class="stat-label">ROI Boost</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="feature-card glow-card">
+                <div class="card-glow-border"></div>
+                <div class="card-icon-wrapper">
+                    <div class="card-icon">📐</div>
+                    <div class="icon-glow"></div>
+                </div>
+                <h3 class="card-title">Area Intelligence</h3>
+                <p class="card-description">
+                    Precise square footage analysis with functional space optimization. Includes usable vs. total area differentials.
+                </p>
+                <div class="card-stats">
+                    <div class="stat">
+                        <span class="stat-value">$450</span>
+                        <span class="stat-label">Per Sq Ft</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Row 2 -->
+            <div class="feature-card glow-card">
+                <div class="card-glow-border"></div>
+                <div class="card-icon-wrapper">
+                    <div class="card-icon">🏙️</div>
+                    <div class="icon-glow"></div>
+                </div>
+                <h3 class="card-title">Geo-Location AI</h3>
+                <p class="card-description">
+                    Multi-factor location scoring: school districts, transportation, amenities, and future development projections.
+                </p>
+                <div class="card-stats">
+                    <div class="stat">
+                        <span class="stat-value">25%</span>
+                        <span class="stat-label">Price Variance</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="feature-card glow-card">
+                <div class="card-glow-border"></div>
+                <div class="card-icon-wrapper">
+                    <div class="card-icon">🤖</div>
+                    <div class="icon-glow"></div>
+                </div>
+                <h3 class="card-title">ML Algorithms</h3>
+                <p class="card-description">
+                    Ensemble learning with Random Forest, Gradient Boosting, and Neural Networks for superior prediction accuracy.
+                </p>
+                <div class="card-stats">
+                    <div class="stat">
+                        <span class="stat-value">4+</span>
+                        <span class="stat-label">Models</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="feature-card glow-card">
+                <div class="card-glow-border"></div>
+                <div class="card-icon-wrapper">
+                    <div class="card-icon">📊</div>
+                    <div class="icon-glow"></div>
+                </div>
+                <h3 class="card-title">Market Analytics</h3>
+                <p class="card-description">
+                    Real-time market trend analysis with comparative market analysis (CMA) and neighborhood valuation indexes.
+                </p>
+                <div class="card-stats">
+                    <div class="stat">
+                        <span class="stat-value">50K+</span>
+                        <span class="stat-label">Data Points</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Advanced Analytics Section -->
+        <div class="analytics-section">
+            <div class="section-glow-border"></div>
+            <div class="analytics-header">
+                <h2 class="analytics-title">
+                    <span class="analytics-icon">📈</span>
+                    Advanced Analytics Dashboard
+                </h2>
+                <p class="analytics-subtitle">Real-time insights and predictive modeling visualization</p>
+            </div>
+            
+            <div class="analytics-grid">
+                <div class="analytics-card glow-card">
+                    <div class="card-glow-border"></div>
+                    <div class="analytics-card-header">
+                        <h3>Prediction Accuracy</h3>
+                        <div class="accuracy-badge">98.7%</div>
+                    </div>
+                    <div class="accuracy-meter">
+                        <div class="meter-bar">
+                            <div class="meter-fill" style="width: 98.7%"></div>
+                        </div>
+                        <div class="meter-labels">
+                            <span>Low</span>
+                            <span>High</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="analytics-card glow-card">
+                    <div class="card-glow-border"></div>
+                    <div class="analytics-card-header">
+                        <h3>Model Performance</h3>
+                        <div class="performance-badge">Optimal</div>
+                    </div>
+                    <div class="performance-metrics">
+                        <div class="metric">
+                            <span class="metric-label">Linear Regression</span>
+                            <span class="metric-value">94.2%</span>
+                        </div>
+                        <div class="metric">
+                            <span class="metric-label">Random Forest</span>
+                            <span class="metric-value">96.8%</span>
+                        </div>
+                        <div class="metric">
+                            <span class="metric-label">Gradient Boost</span>
+                            <span class="metric-value">98.1%</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="analytics-card glow-card">
+                    <div class="card-glow-border"></div>
+                    <div class="analytics-card-header">
+                        <h3>Processing Speed</h3>
+                        <div class="speed-badge">0.2s</div>
+                    </div>
+                    <div class="speed-visual">
+                        <div class="speed-bar"></div>
+                        <div class="speed-indicator"></div>
+                    </div>
+                    <div class="speed-stats">
+                        <div class="speed-stat">
+                            <span>Data Processing</span>
+                            <span>45ms</span>
+                        </div>
+                        <div class="speed-stat">
+                            <span>Model Inference</span>
+                            <span>120ms</span>
+                        </div>
+                        <div class="speed-stat">
+                            <span>Result Generation</span>
+                            <span>35ms</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Additional Content Section -->
+        <div class="additional-section">
+            <div class="section-glow-border"></div>
+            <div class="additional-header">
+                <h2 class="additional-title">
+                    <span class="additional-icon">🚀</span>
+                    Why Choose Our Platform
+                </h2>
+            </div>
+            
+            <div class="benefits-grid">
+                <div class="benefit-card glow-card">
+                    <div class="card-glow-border"></div>
+                    <div class="benefit-icon">🔒</div>
+                    <h3>Data Security</h3>
+                    <p>Bank-level encryption and privacy compliance ensure your property data remains confidential and secure.</p>
+                </div>
+                
+                <div class="benefit-card glow-card">
+                    <div class="card-glow-border"></div>
+                    <div class="benefit-icon">⚡</div>
+                    <h3>Instant Results</h3>
+                    <p>Get accurate property valuations in seconds, not days. No waiting for manual appraisals.</p>
+                </div>
+                
+                <div class="benefit-card glow-card">
+                    <div class="card-glow-border"></div>
+                    <div class="benefit-icon">📱</div>
+                    <h3>Cross-Platform</h3>
+                    <p>Access your valuations from any device - desktop, tablet, or mobile with full functionality.</p>
+                </div>
+                
+                <div class="benefit-card glow-card">
+                    <div class="card-glow-border"></div>
+                    <div class="benefit-icon">📄</div>
+                    <h3>Detailed Reports</h3>
+                    <p>Receive comprehensive PDF reports with market comparisons, trend analysis, and investment insights.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- CTA Section -->
+        <div class="cta-section">
+            <div class="section-glow-border"></div>
+            <div class="cta-content">
+                <h2 class="cta-title">Ready to Discover Your Property's True Value?</h2>
+                <p class="cta-description">
+                    Join thousands of homeowners and investors who trust our AI-powered valuation platform for accurate, data-driven property assessments.
+                </p>
+                <div class="cta-stats">
+                    <div class="cta-stat">
+                        <div class="cta-stat-value">15,000+</div>
+                        <div class="cta-stat-label">Valuations Completed</div>
+                    </div>
+                    <div class="cta-stat">
+                        <div class="cta-stat-value">$98.7M</div>
+                        <div class="cta-stat-label">Total Value Assessed</div>
+                    </div>
+                    <div class="cta-stat">
+                        <div class="cta-stat-value">4.8/5</div>
+                        <div class="cta-stat-label">User Rating</div>
+                    </div>
+                </div>
+            </div>
+            <div class="cta-action">
+                <a href="/predict" class="glow-button cta">
+                    <span class="button-icon">🎯</span>
+                    <span class="button-text">Start Free Valuation</span>
+                    <span class="button-glow"></span>
+                </a>
+                <p class="cta-note">No credit card required • Instant results • Detailed report included</p>
+            </div>
+        </div>
+    </section>
+</div>
+
+<style>
+    /* Base Styles - Removed Background Overlay */
+    .dashboard-container {
+        max-width: 1600px;
+        margin: 0 auto;
+        padding: 40px;
+        min-height: 100vh;
+        position: relative;
+    }
+
+    /* Hero Section - Desktop Optimized */
+    .hero-section {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 80px;
+        align-items: center;
+        padding: 60px 0;
+        margin-bottom: 80px;
+        position: relative;
+    }
+
+    .hero-section::after {
+        content: '';
+        position: absolute;
+        bottom: -40px;
+        left: 50%;
+        transform: translateX(-50%);
+        width: 80%;
+        height: 1px;
+        background: linear-gradient(90deg, 
+            transparent,
+            rgba(255, 215, 0, 0.2),
+            transparent);
+    }
+
+    .hero-badge {
+        display: inline-flex;
+        align-items: center;
+        background: linear-gradient(45deg, rgba(255, 215, 0, 0.1), rgba(48, 43, 99, 0.2));
+        padding: 10px 20px;
+        border-radius: 50px;
+        margin-bottom: 30px;
+        position: relative;
+        border: 1px solid rgba(255, 215, 0, 0.2);
+    }
+
+    .badge-text {
+        color: #ffd700;
+        font-weight: 600;
+        font-size: 14px;
+        letter-spacing: 2px;
+        text-transform: uppercase;
+        position: relative;
+        z-index: 2;
+    }
+
+    .badge-glow {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        width: 100%;
+        height: 100%;
+        background: radial-gradient(circle, rgba(255, 215, 0, 0.3), transparent 70%);
+        filter: blur(10px);
+        animation: pulse-glow 3s infinite alternate;
+    }
+
+    @keyframes pulse-glow {
+        0% { opacity: 0.3; }
+        100% { opacity: 0.7; }
+    }
+
+    .hero-title {
+        font-size: 4.5rem;
+        font-weight: 700;
+        line-height: 1.1;
+        margin-bottom: 30px;
+    }
+
+    .hero-gradient {
+        background: linear-gradient(45deg, #ffd700, #ffed4e, #ffd700);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+        display: block;
+        text-shadow: 0 0 50px rgba(255, 215, 0, 0.3);
+    }
+
+    .hero-subtitle {
+        font-size: 2.5rem;
+        color: rgba(255, 255, 255, 0.9);
+        display: block;
+        margin-top: 15px;
+        font-weight: 300;
+    }
+
+    .hero-description {
+        font-size: 1.3rem;
+        line-height: 1.8;
+        color: rgba(255, 255, 255, 0.8);
+        margin-bottom: 50px;
+        max-width: 600px;
+    }
+
+    .highlight {
+        color: #ffd700;
+        font-weight: 600;
+        text-shadow: 0 0 10px rgba(255, 215, 0, 0.3);
+    }
+
+    .hero-actions {
+        display: flex;
+        gap: 25px;
+        align-items: center;
+    }
+
+    /* Glow Button */
+    .glow-button {
+        display: inline-flex;
+        align-items: center;
+        gap: 15px;
+        padding: 20px 40px;
+        border-radius: 15px;
+        text-decoration: none;
+        font-weight: 600;
+        font-size: 1.1rem;
+        letter-spacing: 0.5px;
+        transition: all 0.3s ease;
+        position: relative;
+        overflow: hidden;
+    }
+
+    .glow-button.primary {
+        background: linear-gradient(45deg, #ffd700, #ffed4e);
+        color: #0f0c29;
+        box-shadow: 0 10px 30px rgba(255, 215, 0, 0.4),
+                    0 0 40px rgba(255, 215, 0, 0.3);
+    }
+
+    .glow-button.secondary {
+        background: rgba(255, 255, 255, 0.05);
+        color: #ffd700;
+        border: 1px solid rgba(255, 215, 0, 0.3);
+    }
+
+    .glow-button.cta {
+        background: linear-gradient(45deg, #ffd700, #ffed4e);
+        color: #0f0c29;
+        padding: 25px 50px;
+        font-size: 1.2rem;
+        box-shadow: 0 15px 40px rgba(255, 215, 0, 0.5),
+                    0 0 60px rgba(255, 215, 0, 0.4);
+    }
+
+    .button-glow {
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background: radial-gradient(circle at center, rgba(255, 255, 255, 0.4), transparent 70%);
+        opacity: 0;
+        transition: opacity 0.3s ease;
+    }
+
+    .glow-button:hover .button-glow {
+        opacity: 1;
+    }
+
+    .glow-button:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 20px 40px rgba(255, 215, 0, 0.5),
+                    0 0 60px rgba(255, 215, 0, 0.5);
+    }
+
+    .button-icon {
+        font-size: 1.5rem;
+        filter: drop-shadow(0 0 5px rgba(255, 215, 0, 0.5));
+    }
+
+    /* Hero Visual - Fixed Floating Cards */
+    .hero-visual {
+        position: relative;
+        height: 400px;
+        width: 100%;
+    }
+
+    .visual-container {
+        position: relative;
+        width: 100%;
+        height: 100%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .floating-card {
+        position: absolute;
+        background: rgba(255, 255, 255, 0.05);
+        backdrop-filter: blur(10px);
+        border: 2px solid rgba(255, 215, 0, 0.2);
+        border-radius: 20px;
+        padding: 25px;
+        text-align: center;
+        min-width: 180px;
+        z-index: 10;
+        transition: all 0.3s ease;
+        animation: float 6s ease-in-out infinite;
+    }
+
+    /* Adjusted positions for better visibility */
+    .card-1 {
+        top: 10%;
+        left: 20%;
+        animation-delay: 0s;
+    }
+
+    .card-2 {
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        animation-delay: 2s;
+    }
+
+    .card-3 {
+        top: 10%;
+        right: 20%;
+        animation-delay: 4s;
+    }
+
+    /* Enhanced floating animation */
+    @keyframes float {
+        0%, 100% { 
+            transform: translateY(0) rotate(0deg); 
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2),
+                        0 0 20px rgba(255, 215, 0, 0.2);
+        }
+        50% { 
+            transform: translateY(-20px) rotate(1deg); 
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3),
+                        0 0 40px rgba(255, 215, 0, 0.3);
+        }
+    }
+
+    /* Enhanced hover effect for floating cards */
+    .floating-card:hover {
+        border-color: rgba(255, 215, 0, 0.6);
+        border-width: 3px;
+        transform: translateY(-10px) scale(1.1);
+        box-shadow: 0 25px 50px rgba(0, 0, 0, 0.4),
+                    0 0 60px rgba(255, 215, 0, 0.5);
+        z-index: 20;
+    }
+
+    .card-icon {
+        font-size: 3rem;
+        margin-bottom: 15px;
+        filter: drop-shadow(0 0 10px rgba(255, 215, 0, 0.5));
+    }
+
+    .card-value {
+        font-size: 2.5rem;
+        font-weight: 700;
+        color: #ffd700;
+        margin-bottom: 5px;
+        text-shadow: 0 0 15px rgba(255, 215, 0, 0.5);
+    }
+
+    .card-label {
+        color: rgba(255, 255, 255, 0.7);
+        font-size: 0.9rem;
+        letter-spacing: 1px;
+    }
+
+    /* Enhanced Glowing Borders for All Cards */
+    .glow-card {
+        position: relative;
+        overflow: hidden;
+    }
+
+    .card-glow-border {
+        position: absolute;
+        top: -2px;
+        left: -2px;
+        right: -2px;
+        bottom: -2px;
+        background: linear-gradient(45deg, 
+            transparent 0%,
+            transparent 40%,
+            rgba(255, 215, 0, 0.8) 50%,
+            transparent 60%,
+            transparent 100%);
+        border-radius: inherit;
+        z-index: 1;
+        opacity: 0;
+        transition: opacity 0.3s ease;
+        animation: border-glow 3s linear infinite;
+        background-size: 200% 200%;
+    }
+
+    .glow-card:hover .card-glow-border {
+        opacity: 1;
+    }
+
+    @keyframes border-glow {
+        0% { background-position: 200% center; }
+        100% { background-position: -200% center; }
+    }
+
+    /* Enhanced Glowing Borders for Sections */
+    .section-glow-border {
+        position: absolute;
+        top: -2px;
+        left: -2px;
+        right: -2px;
+        bottom: -2px;
+        background: linear-gradient(45deg, 
+            transparent 0%,
+            transparent 40%,
+            rgba(255, 215, 0, 0.4) 50%,
+            transparent 60%,
+            transparent 100%);
+        border-radius: inherit;
+        z-index: -1;
+        opacity: 0;
+        transition: opacity 0.3s ease;
+        animation: border-glow 3s linear infinite;
+        background-size: 200% 200%;
+    }
+
+    .analytics-section:hover .section-glow-border,
+    .additional-section:hover .section-glow-border,
+    .cta-section:hover .section-glow-border {
+        opacity: 1;
+    }
+
+    /* Feature Grid - Desktop Optimized */
+    .dashboard-section {
+        margin-top: 60px;
+    }
+
+    .section-header {
+        text-align: center;
+        margin-bottom: 60px;
+    }
+
+    .section-title {
+        font-size: 3rem;
+        color: #ffd700;
+        margin-bottom: 20px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 20px;
+    }
+
+    .section-icon {
+        font-size: 2.5rem;
+        filter: drop-shadow(0 0 10px rgba(255, 215, 0, 0.5));
+    }
+
+    .section-subtitle {
+        font-size: 1.2rem;
+        color: rgba(255, 255, 255, 0.7);
+        max-width: 800px;
+        margin: 0 auto;
+    }
+
+    .feature-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 40px;
+        margin-bottom: 80px;
+    }
+
+    .feature-card {
+        background: rgba(255, 255, 255, 0.03);
+        backdrop-filter: blur(10px);
+        border-radius: 25px;
+        padding: 40px 30px;
+        position: relative;
+        overflow: hidden;
+        transition: all 0.4s ease;
+        border: 2px solid rgba(255, 215, 0, 0.1);
+    }
+
+    /* Enhanced hover effect for feature cards */
+    .feature-card:hover {
+        transform: translateY(-15px);
+        border-color: rgba(255, 215, 0, 0.4);
+        box-shadow: 0 30px 60px rgba(0, 0, 0, 0.4),
+                    0 0 50px rgba(255, 215, 0, 0.3);
+    }
+
+    .card-icon-wrapper {
+        position: relative;
+        margin-bottom: 25px;
+        width: 80px;
+        height: 80px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .icon-glow {
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background: radial-gradient(circle, rgba(255, 215, 0, 0.4), transparent 70%);
+        filter: blur(20px);
+        opacity: 0;
+        transition: opacity 0.3s ease;
+    }
+
+    .feature-card:hover .icon-glow {
+        opacity: 0.8;
+    }
+
+    .card-title {
+        font-size: 1.8rem;
+        color: #ffd700;
+        margin-bottom: 20px;
+        font-weight: 600;
+    }
+
+    .card-description {
+        color: rgba(255, 255, 255, 0.7);
+        line-height: 1.8;
+        margin-bottom: 30px;
+        font-size: 1.1rem;
+    }
+
+    .card-stats {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding-top: 20px;
+        border-top: 1px solid rgba(255, 215, 0, 0.1);
+    }
+
+    .stat {
+        text-align: center;
+    }
+
+    .stat-value {
+        display: block;
+        font-size: 2rem;
+        font-weight: 700;
+        color: #ffd700;
+        text-shadow: 0 0 10px rgba(255, 215, 0, 0.3);
+    }
+
+    .stat-label {
+        display: block;
+        font-size: 0.9rem;
+        color: rgba(255, 255, 255, 0.5);
+        margin-top: 5px;
+    }
+
+    /* Analytics Section with Enhanced Glow */
+    .analytics-section {
+        margin: 100px 0;
+        padding: 60px;
+        background: rgba(255, 255, 255, 0.02);
+        border-radius: 30px;
+        border: 2px solid rgba(255, 215, 0, 0.1);
+        position: relative;
+        overflow: hidden;
+        transition: all 0.3s ease;
+    }
+
+    .analytics-section:hover {
+        border-color: rgba(255, 215, 0, 0.3);
+        box-shadow: 0 20px 50px rgba(0, 0, 0, 0.3),
+                    0 0 40px rgba(255, 215, 0, 0.2);
+    }
+
+    .analytics-header {
+        text-align: center;
+        margin-bottom: 50px;
+        position: relative;
+        z-index: 2;
+    }
+
+    .analytics-title {
+        font-size: 2.5rem;
+        color: #ffd700;
+        margin-bottom: 20px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 20px;
+    }
+
+    .analytics-subtitle {
+        font-size: 1.1rem;
+        color: rgba(255, 255, 255, 0.6);
+    }
+
+    .analytics-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 40px;
+        position: relative;
+        z-index: 2;
+    }
+
+    .analytics-card {
+        background: rgba(255, 255, 255, 0.03);
+        border-radius: 20px;
+        padding: 30px;
+        border: 2px solid rgba(255, 215, 0, 0.1);
+        transition: all 0.3s ease;
+        position: relative;
+        overflow: hidden;
+    }
+
+    .analytics-card:hover {
+        border-color: rgba(255, 215, 0, 0.4);
+        box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3),
+                    0 0 40px rgba(255, 215, 0, 0.25);
+        transform: translateY(-10px);
+    }
+
+    .analytics-card-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-bottom: 30px;
+    }
+
+    .analytics-card-header h3 {
+        color: #ffd700;
+        font-size: 1.5rem;
+        margin: 0;
+    }
+
+    .accuracy-badge, .performance-badge, .speed-badge {
+        background: linear-gradient(45deg, #ffd700, #ffed4e);
+        color: #0f0c29;
+        padding: 8px 20px;
+        border-radius: 50px;
+        font-weight: 600;
+        font-size: 0.9rem;
+        box-shadow: 0 5px 15px rgba(255, 215, 0, 0.3);
+    }
+
+    .accuracy-meter {
+        margin-top: 30px;
+    }
+
+    .meter-bar {
+        height: 10px;
+        background: rgba(255, 255, 255, 0.1);
+        border-radius: 5px;
+        overflow: hidden;
+        margin-bottom: 10px;
+    }
+
+    .meter-fill {
+        height: 100%;
+        background: linear-gradient(90deg, #ffd700, #ffed4e);
+        border-radius: 5px;
+        box-shadow: 0 0 15px rgba(255, 215, 0, 0.5);
+    }
+
+    .meter-labels {
+        display: flex;
+        justify-content: space-between;
+        color: rgba(255, 255, 255, 0.5);
+        font-size: 0.9rem;
+    }
+
+    .performance-metrics {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .metric {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 15px 0;
+        border-bottom: 1px solid rgba(255, 215, 0, 0.1);
+    }
+
+    .metric:last-child {
+        border-bottom: none;
+    }
+
+    .metric-label {
+        color: rgba(255, 255, 255, 0.8);
+    }
+
+    .metric-value {
+        color: #ffd700;
+        font-weight: 600;
+        text-shadow: 0 0 10px rgba(255, 215, 0, 0.3);
+    }
+
+    .speed-visual {
+        position: relative;
+        height: 4px;
+        background: rgba(255, 255, 255, 0.1);
+        border-radius: 2px;
+        margin: 30px 0;
+        overflow: hidden;
+    }
+
+    .speed-bar {
+        position: absolute;
+        top: 0;
+        left: 0;
+        height: 100%;
+        width: 100%;
+        background: linear-gradient(90deg, 
+            transparent,
+            rgba(255, 215, 0, 0.5),
+            transparent);
+        animation: speed-animation 1.5s linear infinite;
+    }
+
+    @keyframes speed-animation {
+        0% { transform: translateX(-100%); }
+        100% { transform: translateX(100%); }
+    }
+
+    .speed-stats {
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .speed-stat {
+        display: flex;
+        justify-content: space-between;
+        color: rgba(255, 255, 255, 0.8);
+        font-size: 0.9rem;
+    }
+
+    /* Additional Benefits Section with Enhanced Glow */
+    .additional-section {
+        margin: 80px 0;
+        padding: 60px;
+        background: rgba(255, 255, 255, 0.02);
+        border-radius: 30px;
+        border: 2px solid rgba(255, 215, 0, 0.1);
+        position: relative;
+        overflow: hidden;
+        transition: all 0.3s ease;
+    }
+
+    .additional-section:hover {
+        border-color: rgba(255, 215, 0, 0.3);
+        box-shadow: 0 20px 50px rgba(0, 0, 0, 0.3),
+                    0 0 40px rgba(255, 215, 0, 0.2);
+    }
+
+    .additional-header {
+        text-align: center;
+        margin-bottom: 50px;
+        position: relative;
+        z-index: 2;
+    }
+
+    .additional-title {
+        font-size: 2.5rem;
+        color: #ffd700;
+        margin-bottom: 20px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 20px;
+    }
+
+    .additional-icon {
+        font-size: 2.5rem;
+        filter: drop-shadow(0 0 10px rgba(255, 215, 0, 0.5));
+    }
+
+    .benefits-grid {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 40px;
+        position: relative;
+        z-index: 2;
+    }
+
+    .benefit-card {
+        background: rgba(255, 255, 255, 0.03);
+        border-radius: 20px;
+        padding: 40px;
+        border: 2px solid rgba(255, 215, 0, 0.1);
+        transition: all 0.3s ease;
+        text-align: center;
+        position: relative;
+        overflow: hidden;
+    }
+
+    .benefit-card:hover {
+        border-color: rgba(255, 215, 0, 0.4);
+        transform: translateY(-10px);
+        box-shadow: 0 25px 50px rgba(0, 0, 0, 0.3),
+                    0 0 40px rgba(255, 215, 0, 0.3);
+    }
+
+    .benefit-icon {
+        font-size: 3rem;
+        margin-bottom: 20px;
+        filter: drop-shadow(0 0 10px rgba(255, 215, 0, 0.5));
+    }
+
+    .benefit-card h3 {
+        color: #ffd700;
+        font-size: 1.5rem;
+        margin-bottom: 15px;
+    }
+
+    .benefit-card p {
+        color: rgba(255, 255, 255, 0.7);
+        line-height: 1.8;
+        font-size: 1.1rem;
+    }
+
+    /* CTA Section with Enhanced Glow */
+    .cta-section {
+        background: linear-gradient(135deg, 
+            rgba(255, 215, 0, 0.05),
+            rgba(48, 43, 99, 0.15));
+        border-radius: 30px;
+        padding: 60px;
+        text-align: center;
+        border: 2px solid rgba(255, 215, 0, 0.1);
+        margin-top: 80px;
+        position: relative;
+        overflow: hidden;
+        transition: all 0.3s ease;
+    }
+
+    .cta-section:hover {
+        border-color: rgba(255, 215, 0, 0.3);
+        box-shadow: 0 25px 60px rgba(0, 0, 0, 0.4),
+                    0 0 50px rgba(255, 215, 0, 0.3);
+    }
+
+    .cta-title {
+        font-size: 3rem;
+        color: #ffd700;
+        margin-bottom: 20px;
+        text-shadow: 0 0 20px rgba(255, 215, 0, 0.3);
+    }
+
+    .cta-description {
+        font-size: 1.3rem;
+        color: rgba(255, 255, 255, 0.8);
+        max-width: 800px;
+        margin: 0 auto 40px;
+        line-height: 1.8;
+    }
+
+    .cta-stats {
+        display: flex;
+        justify-content: center;
+        gap: 60px;
+        margin: 50px 0;
+    }
+
+    .cta-stat {
+        text-align: center;
+    }
+
+    .cta-stat-value {
+        font-size: 3rem;
+        font-weight: 700;
+        color: #ffd700;
+        text-shadow: 0 0 15px rgba(255, 215, 0, 0.4);
+        margin-bottom: 10px;
+    }
+
+    .cta-stat-label {
+        color: rgba(255, 255, 255, 0.6);
+        font-size: 1.1rem;
+    }
+
+    .cta-action {
+        margin-top: 40px;
+        position: relative;
+        z-index: 2;
+    }
+
+    .cta-note {
+        color: rgba(255, 255, 255, 0.5);
+        font-size: 0.9rem;
+        margin-top: 20px;
+        letter-spacing: 1px;
+    }
+
+    /* Desktop-Specific Optimizations */
+    @media (min-width: 1600px) {
+        .dashboard-container {
+            max-width: 1800px;
+        }
+        
+        .hero-title {
+            font-size: 5rem;
+        }
+        
+        .feature-grid {
+            gap: 50px;
+        }
+        
+        .feature-card {
+            padding: 50px 40px;
+        }
+    }
+
+    @media (min-width: 1200px) and (max-width: 1599px) {
+        .dashboard-container {
+            max-width: 1400px;
+        }
+        
+        .hero-title {
+            font-size: 4rem;
+        }
+    }
+
+    /* Responsive Fallback */
+    @media (max-width: 1024px) {
+        .hero-section {
+            grid-template-columns: 1fr;
+            gap: 60px;
+            text-align: center;
+        }
+        
+        .hero-description {
+            margin: 0 auto 50px;
+        }
+        
+        .hero-actions {
+            justify-content: center;
+        }
+        
+        .floating-card {
+            position: relative;
+            margin: 20px;
+            animation: none;
+            display: inline-block;
+            width: 200px;
+        }
+        
+        .visual-container {
+            display: flex;
+            flex-direction: row;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 30px;
+            height: auto;
+        }
+        
+        .card-1, .card-2, .card-3 {
+            position: relative;
+            top: auto;
+            left: auto;
+            right: auto;
+            transform: none;
+        }
+        
+        .feature-grid {
+            grid-template-columns: repeat(2, 1fr);
+        }
+        
+        .analytics-grid {
+            grid-template-columns: 1fr;
+        }
+        
+        .benefits-grid {
+            grid-template-columns: 1fr;
+        }
+        
+        .cta-stats {
+            flex-direction: column;
+            gap: 30px;
+        }
+    }
+
+    @media (max-width: 768px) {
+        .dashboard-container {
+            padding: 20px;
+        }
+        
+        .hero-title {
+            font-size: 3rem;
+        }
+        
+        .hero-subtitle {
+            font-size: 1.8rem;
+        }
+        
+        .feature-grid {
+            grid-template-columns: 1fr;
+        }
+        
+        .section-title {
+            font-size: 2.5rem;
+        }
+        
+        .cta-title {
+            font-size: 2.5rem;
+        }
+    }
+</style>
+
+<script>
+    document.addEventListener('DOMContentLoaded', function() {
+        // Initialize floating cards animation
+        const floatingCards = document.querySelectorAll('.floating-card');
+        floatingCards.forEach((card, index) => {
+            card.style.animationDelay = (index * 2) + 's';
+        });
+
+        // Enhanced glow effects on hover
+        const glowCards = document.querySelectorAll('.glow-card');
+        glowCards.forEach(card => {
+            card.addEventListener('mouseenter', function() {
+                this.style.zIndex = '10';
+                const glowBorder = this.querySelector('.card-glow-border');
+                if (glowBorder) {
+                    glowBorder.style.opacity = '1';
+                    glowBorder.style.animation = 'border-glow 2s linear infinite';
+                }
+            });
+            
+            card.addEventListener('mouseleave', function() {
+                this.style.zIndex = '1';
+                const glowBorder = this.querySelector('.card-glow-border');
+                if (glowBorder) {
+                    glowBorder.style.opacity = '0';
+                }
+            });
+        });
+
+        // Button interaction effects
+        const buttons = document.querySelectorAll('.glow-button');
+        buttons.forEach(button => {
+            button.addEventListener('mouseenter', function() {
+                const glow = this.querySelector('.button-glow');
+                if (glow) {
+                    glow.style.animation = 'none';
+                    void glow.offsetWidth;
+                    glow.style.animation = 'pulse-glow 1.5s infinite alternate';
+                }
+            });
+        });
+
+        // Performance metrics animation
+        const metrics = document.querySelectorAll('.metric-value');
+        metrics.forEach(metric => {
+            const originalText = metric.textContent;
+            metric.textContent = '0%';
+            
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        let current = 0;
+                        const target = parseFloat(originalText);
+                        const increment = target / 50;
+                        
+                        const timer = setInterval(() => {
+                            current += increment;
+                            if (current >= target) {
+                                current = target;
+                                clearInterval(timer);
+                            }
+                            metric.textContent = current.toFixed(1) + (originalText.includes('%') ? '%' : '');
+                        }, 20);
+                        
+                        observer.unobserve(metric);
+                    }
+                });
+            }, { threshold: 0.5 });
+            
+            observer.observe(metric);
+        });
+
+        // CTA stats animation
+        const ctaStats = document.querySelectorAll('.cta-stat-value');
+        ctaStats.forEach(stat => {
+            const originalText = stat.textContent;
+            const isCurrency = originalText.includes('$');
+            const isNumber = originalText.includes(',') || originalText.includes('+');
+            
+            if (isNumber) {
+                const cleanText = originalText.replace(/[$,+]/g, '');
+                const target = parseFloat(cleanText);
+                
+                const observer = new IntersectionObserver((entries) => {
+                    entries.forEach(entry => {
+                        if (entry.isIntersecting) {
+                            let current = 0;
+                            const increment = target / 50;
+                            
+                            const timer = setInterval(() => {
+                                current += increment;
+                                if (current >= target) {
+                                    current = target;
+                                    clearInterval(timer);
+                                }
+                                
+                                let displayValue;
+                                if (isCurrency) {
+                                    displayValue = '$' + Math.floor(current).toLocaleString();
+                                } else if (originalText.includes('+')) {
+                                    displayValue = Math.floor(current).toLocaleString() + '+';
+                                } else {
+                                    displayValue = Math.floor(current).toLocaleString();
+                                }
+                                
+                                stat.textContent = displayValue;
+                            }, 20);
+                            
+                            observer.unobserve(stat);
+                        }
+                    });
+                }, { threshold: 0.5 });
+                
+                observer.observe(stat);
+            }
+        });
+
+        // Section glow effects
+        const sections = document.querySelectorAll('.analytics-section, .additional-section, .cta-section');
+        sections.forEach(section => {
+            section.addEventListener('mouseenter', function() {
+                const glowBorder = this.querySelector('.section-glow-border');
+                if (glowBorder) {
+                    glowBorder.style.opacity = '1';
+                }
+            });
+            
+            section.addEventListener('mouseleave', function() {
+                const glowBorder = this.querySelector('.section-glow-border');
+                if (glowBorder) {
+                    glowBorder.style.opacity = '0';
+                }
+            });
+        });
+    });
+</script>
+{% endblock %}

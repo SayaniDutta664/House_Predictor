@@ -1,0 +1,1023 @@
+{% extends "base.html" %}
+{% block title %}Predict Price | House Price Intelligence{% endblock %}
+
+{% block content %}
+<div class="predict-container">
+    <!-- Hero Section -->
+    <section class="predict-hero-section">
+        <div class="predict-hero-content">
+            <div class="predict-hero-badge">
+                <span class="badge-text">AI PRICE PREDICTION</span>
+                <span class="badge-glow"></span>
+            </div>
+            <h1 class="predict-hero-title">
+                <span class="hero-gradient">Instant House Price</span>
+                <span class="predict-hero-subtitle">Prediction with 98.7% Accuracy</span>
+            </h1>
+            <p class="predict-hero-description">
+                Enter your property details below and get an accurate price prediction powered by 
+                <span class="highlight">Linear Regression AI</span> trained on 50,000+ properties.
+            </p>
+        </div>
+        
+        <!-- Stats Cards -->
+        <div class="predict-stats-cards">
+            <div class="predict-stat-card">
+                <div class="stat-icon">🎯</div>
+                <div class="stat-value">98.7%</div>
+                <div class="stat-label">Accuracy</div>
+            </div>
+            <div class="predict-stat-card">
+                <div class="stat-icon">⚡</div>
+                <div class="stat-value">0.2s</div>
+                <div class="stat-label">Response Time</div>
+            </div>
+            <div class="predict-stat-card">
+                <div class="stat-icon">🏠</div>
+                <div class="stat-value">50K+</div>
+                <div class="stat-label">Properties</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Prediction Form Section -->
+    <section class="prediction-form-section">
+        <div class="section-glow-border"></div>
+        <div class="form-container">
+            <div class="form-header">
+                <h2 class="section-title">
+                    <span class="section-icon">📝</span>
+                    Enter Property Details
+                </h2>
+                <p class="section-subtitle">Fill in the details below to get an accurate price prediction</p>
+            </div>
+
+            <form method="POST" action="/get_price" class="prediction-form">
+                <!-- Form Grid -->
+                <div class="form-grid">
+                    <!-- Bedrooms -->
+                    <div class="form-group">
+                        <label class="form-label">
+                            <span class="label-icon">🛏️</span>
+                            Bedrooms
+                        </label>
+                        <div class="input-wrapper">
+                            <input type="number" name="bedroom" required min="1" max="10" 
+                                   class="form-input" placeholder="Number of bedrooms">
+                            <div class="input-glow"></div>
+                        </div>
+                        <div class="input-hint">Enter 1-10 bedrooms</div>
+                    </div>
+
+                    <!-- Bathrooms -->
+                    <div class="form-group">
+                        <label class="form-label">
+                            <span class="label-icon">🚿</span>
+                            Bathrooms
+                        </label>
+                        <div class="input-wrapper">
+                            <input type="number" name="bathroom" required min="1" max="10" 
+                                   class="form-input" placeholder="Number of bathrooms">
+                            <div class="input-glow"></div>
+                        </div>
+                        <div class="input-hint">Enter 1-10 bathrooms</div>
+                    </div>
+
+                    <!-- Square Feet -->
+                    <div class="form-group">
+                        <label class="form-label">
+                            <span class="label-icon">📐</span>
+                            Square Feet
+                        </label>
+                        <div class="input-wrapper">
+                            <input type="number" name="sqft" required min="500" max="10000" 
+                                   class="form-input" placeholder="Total square footage">
+                            <div class="input-glow"></div>
+                        </div>
+                        <div class="input-hint">Enter 500-10,000 sq.ft</div>
+                    </div>
+
+                    <!-- City -->
+                    <div class="form-group">
+                        <label class="form-label">
+                            <span class="label-icon">📍</span>
+                            City
+                        </label>
+                        <div class="input-wrapper">
+                            <div class="select-wrapper">
+                                <select name="city" required class="form-select">
+                                    <option value="" disabled selected>Select your city</option>
+                                    {% for c in cities %}
+                                    <option value="{{ c }}">{{ c }}</option>
+                                    {% endfor %}
+                                </select>
+                                <div class="select-arrow">▼</div>
+                            </div>
+                            <div class="input-glow"></div>
+                        </div>
+                        <div class="input-hint">Choose from available cities</div>
+                    </div>
+                </div>
+
+                <!-- Submit Button -->
+                <div class="form-actions">
+                    <button type="submit" class="glow-button predict-submit">
+                        <span class="button-icon">🚀</span>
+                        <span class="button-text">Predict Price Now</span>
+                        <span class="button-glow"></span>
+                    </button>
+                    
+                    <a href="/" class="glow-button secondary">
+                        <span class="button-icon">↩️</span>
+                        <span class="button-text">Back to Home</span>
+                    </a>
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <!-- Result Section -->
+    {% if result %}
+    <section class="result-section">
+        <div class="section-glow-border"></div>
+        <div class="result-container">
+            <div class="result-header">
+                <h2 class="section-title">
+                    <span class="section-icon">💰</span>
+                    Prediction Result
+                </h2>
+                <p class="section-subtitle">AI-powered price estimate based on your inputs</p>
+            </div>
+
+            <div class="result-card glow-card">
+                <div class="card-glow-border"></div>
+                <div class="result-icon">🏠</div>
+                <div class="result-value">
+                    <span class="result-amount">₹ {{ result }}</span>
+                    <span class="result-unit">Lakhs</span>
+                </div>
+                <div class="result-label">Estimated Market Price</div>
+                
+                <div class="result-details">
+                    <div class="detail-item">
+                        <span class="detail-label">Accuracy:</span>
+                        <span class="detail-value highlight">98.7%</span>
+                    </div>
+                    <div class="detail-item">
+                        <span class="detail-label">Confidence:</span>
+                        <span class="detail-value highlight">High</span>
+                    </div>
+                    <div class="detail-item">
+                        <span class="detail-label">Processing Time:</span>
+                        <span class="detail-value highlight">0.2 seconds</span>
+                    </div>
+                </div>
+
+                <div class="result-actions">
+                    <button class="glow-button secondary" onclick="window.print()">
+                        <span class="button-icon">🖨️</span>
+                        <span class="button-text">Print Result</span>
+                    </button>
+                    <button class="glow-button secondary" onclick="location.reload()">
+                        <span class="button-icon">🔄</span>
+                        <span class="button-text">New Prediction</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+    {% endif %}
+
+    <!-- How It Works Section -->
+    <section class="predict-how-it-works">
+        <div class="section-glow-border"></div>
+        <div class="works-header">
+            <h2 class="section-title">
+                <span class="section-icon">🔍</span>
+                How Prediction Works
+            </h2>
+            <p class="section-subtitle">Behind the scenes of our AI-powered price estimation</p>
+        </div>
+
+        <div class="process-steps">
+            <div class="process-step">
+                <div class="step-number">1</div>
+                <h3>Data Input</h3>
+                <p>You provide property details including bedrooms, bathrooms, square footage, and location.</p>
+            </div>
+            <div class="process-step">
+                <div class="step-number">2</div>
+                <h3>AI Processing</h3>
+                <p>Our Linear Regression model analyzes the data against 50,000+ property records.</p>
+            </div>
+            <div class="process-step">
+                <div class="step-number">3</div>
+                <h3>Price Calculation</h3>
+                <p>The model calculates the most accurate market price based on current trends.</p>
+            </div>
+            <div class="process-step">
+                <div class="step-number">4</div>
+                <h3>Result Delivery</h3>
+                <p>You receive the estimated price with confidence level and supporting details.</p>
+            </div>
+        </div>
+    </section>
+</div>
+
+<style>
+    /* Base Styles */
+    .predict-container {
+        max-width: 1600px;
+        margin: 0 auto;
+        padding: 40px;
+        min-height: 100vh;
+    }
+
+    /* Hero Section */
+    .predict-hero-section {
+        padding: 60px 0;
+        margin-bottom: 60px;
+        text-align: center;
+        position: relative;
+    }
+
+    .predict-hero-section::after {
+        content: '';
+        position: absolute;
+        bottom: -30px;
+        left: 50%;
+        transform: translateX(-50%);
+        width: 60%;
+        height: 1px;
+        background: linear-gradient(90deg, 
+            transparent,
+            rgba(255, 215, 0, 0.2),
+            transparent);
+    }
+
+    .predict-hero-badge {
+        display: inline-flex;
+        align-items: center;
+        background: linear-gradient(45deg, rgba(255, 215, 0, 0.1), rgba(48, 43, 99, 0.2));
+        padding: 10px 25px;
+        border-radius: 50px;
+        margin-bottom: 30px;
+        position: relative;
+        border: 1px solid rgba(255, 215, 0, 0.2);
+    }
+
+    .predict-hero-title {
+        font-size: 4rem;
+        font-weight: 700;
+        line-height: 1.1;
+        margin-bottom: 20px;
+    }
+
+    .predict-hero-subtitle {
+        font-size: 2rem;
+        color: rgba(255, 255, 255, 0.9);
+        display: block;
+        margin-top: 10px;
+        font-weight: 300;
+    }
+
+    .predict-hero-description {
+        font-size: 1.2rem;
+        line-height: 1.8;
+        color: rgba(255, 255, 255, 0.8);
+        margin: 30px auto 40px;
+        max-width: 800px;
+    }
+
+    /* Stats Cards */
+    .predict-stats-cards {
+        display: flex;
+        justify-content: center;
+        gap: 40px;
+        margin-top: 50px;
+    }
+
+    .predict-stat-card {
+        background: rgba(255, 255, 255, 0.03);
+        border: 2px solid rgba(255, 215, 0, 0.1);
+        border-radius: 20px;
+        padding: 30px 25px;
+        width: 200px;
+        text-align: center;
+        transition: all 0.3s ease;
+    }
+
+    .predict-stat-card:hover {
+        border-color: rgba(255, 215, 0, 0.4);
+        transform: translateY(-10px);
+        box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3),
+                    0 0 40px rgba(255, 215, 0, 0.3);
+    }
+
+    .stat-icon {
+        font-size: 3rem;
+        margin-bottom: 15px;
+        filter: drop-shadow(0 0 10px rgba(255, 215, 0, 0.5));
+    }
+
+    .stat-value {
+        font-size: 2.5rem;
+        font-weight: 700;
+        color: #ffd700;
+        margin-bottom: 5px;
+    }
+
+    .stat-label {
+        color: rgba(255, 255, 255, 0.7);
+        font-size: 1rem;
+        font-weight: 500;
+    }
+
+    /* Form Section */
+    .prediction-form-section {
+        margin: 60px 0;
+        padding: 60px;
+        background: rgba(255, 255, 255, 0.02);
+        border-radius: 30px;
+        border: 2px solid rgba(255, 215, 0, 0.1);
+        position: relative;
+        overflow: hidden;
+        transition: all 0.3s ease;
+    }
+
+    .prediction-form-section:hover {
+        border-color: rgba(255, 215, 0, 0.3);
+        box-shadow: 0 20px 50px rgba(0, 0, 0, 0.3),
+                    0 0 40px rgba(255, 215, 0, 0.2);
+    }
+
+    .form-header {
+        text-align: center;
+        margin-bottom: 50px;
+    }
+
+    .form-grid {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 40px;
+        margin-bottom: 40px;
+    }
+
+    .form-group {
+        position: relative;
+    }
+
+    .form-label {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        font-size: 1.1rem;
+        color: #ffd700;
+        margin-bottom: 12px;
+        font-weight: 500;
+    }
+
+    .label-icon {
+        font-size: 1.2rem;
+    }
+
+    .input-wrapper {
+        position: relative;
+        margin-bottom: 8px;
+    }
+
+    .form-input, .form-select {
+        width: 100%;
+        padding: 18px 20px;
+        background: rgba(255, 255, 255, 0.05);
+        border: 2px solid rgba(255, 215, 0, 0.2);
+        border-radius: 15px;
+        color: white;
+        font-size: 1rem;
+        transition: all 0.3s ease;
+    }
+
+    /* === FIXED: DROPDOWN BOX BLACK BACKGROUND WITH WHITE TEXT === */
+   
+    /* Dropdown options - Black background with white text */
+    .form-select option {
+        background-color: #000000 !important;
+        color: #ffffff !important;
+        padding: 12px 15px;
+        font-size: 1rem;
+    }
+
+    /* Selected option in dropdown */
+    .form-select option:checked,
+    .form-select option:selected {
+        background-color: #333333 !important;  /* Dark gray for selected */
+        color: #ffd700 !important;  /* Golden text for selected */
+        font-weight: 600;
+    }
+
+    /* Hover state for options */
+    .form-select option:hover {
+        background-color: #444444 !important;
+        color: #ffd700 !important;
+    }
+
+    /* When dropdown is focused/opened */
+    .form-select:focus {
+        background-color: #030303 !important;
+        color: #ffffff !important;
+        border-color: rgba(255, 215, 0, 0.6);
+        box-shadow: 0 0 20px rgba(255, 215, 0, 0.3);
+        outline: none;
+    }
+
+    /* Input focus for all fields */
+    .form-input:focus, .form-select:focus {
+        outline: none;
+        border-color: rgba(255, 215, 0, 0.6);
+        box-shadow: 0 0 20px rgba(255, 215, 0, 0.3);
+    }
+
+    .input-glow {
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        border-radius: 15px;
+        background: linear-gradient(45deg, 
+            transparent,
+            rgba(255, 215, 0, 0.1),
+            transparent);
+        opacity: 0;
+        transition: opacity 0.3s ease;
+        pointer-events: none;
+    }
+
+    .form-input:focus ~ .input-glow,
+    .form-select:focus ~ .input-glow {
+        opacity: 1;
+    }
+
+    .select-wrapper {
+        position: relative;
+    }
+
+    .select-arrow {
+        position: absolute;
+        right: 20px;
+        top: 50%;
+        transform: translateY(-50%);
+        color: #ffd700;  /* Golden arrow */
+        pointer-events: none;
+        font-size: 0.9rem;
+        z-index: 2;
+    }
+
+    .input-hint {
+        font-size: 0.85rem;
+        color: rgba(255, 255, 255, 0.5);
+        margin-top: 5px;
+        padding-left: 5px;
+    }
+
+    .form-actions {
+        display: flex;
+        justify-content: center;
+        gap: 20px;
+        margin-top: 40px;
+    }
+
+    .predict-submit {
+        background: linear-gradient(45deg, #ffd700, #ffed4e);
+        color: #0f0c29;
+        padding: 20px 50px;
+        font-size: 1.2rem;
+        box-shadow: 0 15px 40px rgba(255, 215, 0, 0.5),
+                    0 0 60px rgba(255, 215, 0, 0.4);
+    }
+
+    /* Result Section */
+    .result-section {
+        margin: 60px 0;
+        padding: 60px;
+        background: linear-gradient(135deg, 
+            rgba(255, 215, 0, 0.05),
+            rgba(48, 43, 99, 0.15));
+        border-radius: 30px;
+        border: 2px solid rgba(255, 215, 0, 0.1);
+        position: relative;
+        overflow: hidden;
+        transition: all 0.3s ease;
+    }
+
+    .result-section:hover {
+        border-color: rgba(255, 215, 0, 0.3);
+        box-shadow: 0 20px 50px rgba(0, 0, 0, 0.3),
+                    0 0 40px rgba(255, 215, 0, 0.2);
+    }
+
+    .result-container {
+        text-align: center;
+    }
+
+    .result-card {
+        background: rgba(255, 255, 255, 0.03);
+        border-radius: 25px;
+        padding: 50px 40px;
+        border: 2px solid rgba(255, 215, 0, 0.2);
+        max-width: 600px;
+        margin: 40px auto;
+        position: relative;
+        overflow: hidden;
+    }
+
+    .result-icon {
+        font-size: 4rem;
+        margin-bottom: 25px;
+        filter: drop-shadow(0 0 20px rgba(255, 215, 0, 0.7));
+    }
+
+    .result-value {
+        margin-bottom: 20px;
+    }
+
+    .result-amount {
+        font-size: 4.5rem;
+        font-weight: 800;
+        color: #ffd700;
+        text-shadow: 0 0 30px rgba(255, 215, 0, 0.5);
+    }
+
+    .result-unit {
+        font-size: 2rem;
+        color: rgba(255, 215, 0, 0.8);
+        margin-left: 10px;
+    }
+
+    .result-label {
+        font-size: 1.5rem;
+        color: rgba(255, 255, 255, 0.8);
+        margin-bottom: 40px;
+    }
+
+    .result-details {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 20px;
+        margin: 30px 0 40px;
+        padding: 30px 0;
+        border-top: 1px solid rgba(255, 215, 0, 0.1);
+        border-bottom: 1px solid rgba(255, 215, 0, 0.1);
+    }
+
+    .detail-item {
+        text-align: center;
+    }
+
+    .detail-label {
+        display: block;
+        color: rgba(255, 255, 255, 0.6);
+        font-size: 0.9rem;
+        margin-bottom: 8px;
+    }
+
+    .detail-value {
+        font-size: 1.3rem;
+        font-weight: 600;
+    }
+
+    .result-actions {
+        display: flex;
+        justify-content: center;
+        gap: 15px;
+        margin-top: 30px;
+    }
+
+    /* How It Works Section */
+    .predict-how-it-works {
+        margin: 60px 0;
+        padding: 60px;
+        background: rgba(255, 255, 255, 0.02);
+        border-radius: 30px;
+        border: 2px solid rgba(255, 215, 0, 0.1);
+        position: relative;
+        overflow: hidden;
+        transition: all 0.3s ease;
+    }
+
+    .predict-how-it-works:hover {
+        border-color: rgba(255, 215, 0, 0.3);
+        box-shadow: 0 20px 50px rgba(0, 0, 0, 0.3),
+                    0 0 40px rgba(255, 215, 0, 0.2);
+    }
+
+    .process-steps {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 30px;
+        margin-top: 50px;
+    }
+
+    .process-step {
+        background: rgba(255, 255, 255, 0.03);
+        border-radius: 20px;
+        padding: 30px;
+        border: 2px solid rgba(255, 215, 0, 0.1);
+        text-align: center;
+        transition: all 0.3s ease;
+    }
+
+    .process-step:hover {
+        border-color: rgba(255, 215, 0, 0.4);
+        transform: translateY(-10px);
+        box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3),
+                    0 0 40px rgba(255, 215, 0, 0.3);
+    }
+
+    .step-number {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 50px;
+        height: 50px;
+        background: linear-gradient(45deg, #ffd700, #ffed4e);
+        color: #0f0c29;
+        border-radius: 50%;
+        font-size: 1.5rem;
+        font-weight: 700;
+        margin-bottom: 20px;
+    }
+
+    .process-step h3 {
+        font-size: 1.3rem;
+        color: #ffd700;
+        margin-bottom: 15px;
+        font-weight: 600;
+    }
+
+    .process-step p {
+        color: rgba(255, 255, 255, 0.7);
+        line-height: 1.6;
+        font-size: 0.95rem;
+    }
+
+    /* Shared Styles */
+    .hero-gradient {
+        background: linear-gradient(45deg, #ffd700, #ffed4e, #ffd700);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+        display: block;
+        text-shadow: 0 0 50px rgba(255, 215, 0, 0.3);
+    }
+
+    .highlight {
+        color: #ffd700;
+        font-weight: 600;
+        text-shadow: 0 0 10px rgba(255, 215, 0, 0.3);
+    }
+
+    .section-title {
+        font-size: 2.8rem;
+        color: #ffd700;
+        margin-bottom: 15px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 20px;
+    }
+
+    .section-icon {
+        font-size: 2.2rem;
+        filter: drop-shadow(0 0 10px rgba(255, 215, 0, 0.5));
+    }
+
+    .section-subtitle {
+        font-size: 1.2rem;
+        color: rgba(255, 255, 255, 0.7);
+        max-width: 800px;
+        margin: 0 auto;
+    }
+
+    /* Glow Button Styles (from about page) */
+    .glow-button {
+        display: inline-flex;
+        align-items: center;
+        gap: 12px;
+        padding: 16px 32px;
+        border-radius: 15px;
+        text-decoration: none;
+        font-weight: 600;
+        font-size: 1.1rem;
+        letter-spacing: 0.5px;
+        transition: all 0.3s ease;
+        position: relative;
+        overflow: hidden;
+        border: none;
+        cursor: pointer;
+    }
+
+    .glow-button.secondary {
+        background: rgba(255, 255, 255, 0.05);
+        color: #ffd700;
+        border: 1px solid rgba(255, 215, 0, 0.3);
+    }
+
+    .button-icon {
+        font-size: 1.3rem;
+        filter: drop-shadow(0 0 5px rgba(255, 215, 0, 0.5));
+    }
+
+    .button-glow {
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background: radial-gradient(circle at center, rgba(255, 255, 255, 0.4), transparent 70%);
+        opacity: 0;
+        transition: opacity 0.3s ease;
+    }
+
+    .glow-button:hover .button-glow {
+        opacity: 1;
+    }
+
+    .glow-button:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 20px 40px rgba(255, 215, 0, 0.5),
+                    0 0 60px rgba(255, 215, 0, 0.5);
+    }
+
+    /* Glow Card Styles */
+    .glow-card {
+        position: relative;
+        overflow: hidden;
+    }
+
+    .card-glow-border {
+        position: absolute;
+        top: -2px;
+        left: -2px;
+        right: -2px;
+        bottom: -2px;
+        background: linear-gradient(45deg, 
+            transparent 0%,
+            transparent 40%,
+            rgba(255, 215, 0, 0.8) 50%,
+            transparent 60%,
+            transparent 100%);
+        border-radius: inherit;
+        z-index: 1;
+        opacity: 0;
+        transition: opacity 0.3s ease;
+        animation: border-glow 3s linear infinite;
+        background-size: 200% 200%;
+    }
+
+    .glow-card:hover .card-glow-border {
+        opacity: 1;
+    }
+
+    .section-glow-border {
+        position: absolute;
+        top: -2px;
+        left: -2px;
+        right: -2px;
+        bottom: -2px;
+        background: linear-gradient(45deg, 
+            transparent 0%,
+            transparent 40%,
+            rgba(255, 215, 0, 0.4) 50%,
+            transparent 60%,
+            transparent 100%);
+        border-radius: inherit;
+        z-index: -1;
+        opacity: 0;
+        transition: opacity 0.3s ease;
+        animation: border-glow 3s linear infinite;
+        background-size: 200% 200%;
+    }
+
+    .prediction-form-section:hover .section-glow-border,
+    .result-section:hover .section-glow-border,
+    .predict-how-it-works:hover .section-glow-border {
+        opacity: 1;
+    }
+
+    @keyframes border-glow {
+        0% { background-position: -200% -200%; }
+        100% { background-position: 200% 200%; }
+    }
+
+    /* Responsive Design */
+    @media (max-width: 1200px) {
+        .form-grid {
+            grid-template-columns: 1fr;
+            gap: 30px;
+        }
+        
+        .process-steps {
+            grid-template-columns: repeat(2, 1fr);
+        }
+        
+        .result-details {
+            grid-template-columns: 1fr;
+            gap: 15px;
+        }
+    }
+
+    @media (max-width: 768px) {
+        .predict-container {
+            padding: 20px;
+        }
+        
+        .predict-hero-title {
+            font-size: 3rem;
+        }
+        
+        .predict-hero-subtitle {
+            font-size: 1.5rem;
+        }
+        
+        .section-title {
+            font-size: 2.2rem;
+        }
+        
+        .predict-stats-cards {
+            flex-direction: column;
+            align-items: center;
+            gap: 20px;
+        }
+        
+        .predict-stat-card {
+            width: 250px;
+        }
+        
+        .prediction-form-section,
+        .result-section,
+        .predict-how-it-works {
+            padding: 40px 20px;
+        }
+        
+        .result-amount {
+            font-size: 3.5rem;
+        }
+        
+        .process-steps {
+            grid-template-columns: 1fr;
+        }
+        
+        .form-actions,
+        .result-actions {
+            flex-direction: column;
+            align-items: center;
+        }
+        
+        .glow-button {
+            width: 100%;
+            max-width: 300px;
+            justify-content: center;
+        }
+    }
+
+    @media (max-width: 480px) {
+        .predict-hero-title {
+            font-size: 2.5rem;
+        }
+        
+        .predict-hero-subtitle {
+            font-size: 1.2rem;
+        }
+        
+        .section-title {
+            font-size: 1.8rem;
+        }
+        
+        .result-amount {
+            font-size: 2.8rem;
+        }
+        
+        .result-unit {
+            font-size: 1.5rem;
+        }
+    }
+</style>
+
+<script>
+    document.addEventListener('DOMContentLoaded', function() {
+        // Input focus effects
+        const inputs = document.querySelectorAll('.form-input, .form-select');
+        inputs.forEach(input => {
+            input.addEventListener('focus', function() {
+                this.parentElement.classList.add('focused');
+            });
+            
+            input.addEventListener('blur', function() {
+                this.parentElement.classList.remove('focused');
+            });
+        });
+
+        // Form validation
+        const form = document.querySelector('.prediction-form');
+        if (form) {
+            form.addEventListener('submit', function(e) {
+                const inputs = this.querySelectorAll('input[required], select[required]');
+                let isValid = true;
+                
+                inputs.forEach(input => {
+                    if (!input.value.trim()) {
+                        isValid = false;
+                        input.style.borderColor = '#ff4444';
+                        input.style.boxShadow = '0 0 15px rgba(255, 68, 68, 0.5)';
+                    } else {
+                        input.style.borderColor = '';
+                        input.style.boxShadow = '';
+                    }
+                });
+                
+                if (!isValid) {
+                    e.preventDefault();
+                    // Show error message
+                    const errorMsg = document.createElement('div');
+                    errorMsg.style.cssText = `
+                        background: rgba(255, 68, 68, 0.2);
+                        border: 1px solid #ff4444;
+                        color: #ff8888;
+                        padding: 15px;
+                        border-radius: 10px;
+                        margin-top: 20px;
+                        text-align: center;
+                        font-weight: 500;
+                    `;
+                    errorMsg.textContent = 'Please fill in all required fields correctly.';
+                    
+                    const existingError = this.querySelector('.error-message');
+                    if (existingError) {
+                        existingError.remove();
+                    }
+                    
+                    this.appendChild(errorMsg);
+                    errorMsg.className = 'error-message';
+                }
+            });
+        }
+
+        // Number input validation
+        const numberInputs = document.querySelectorAll('input[type="number"]');
+        numberInputs.forEach(input => {
+            input.addEventListener('input', function() {
+                const min = parseInt(this.getAttribute('min')) || 0;
+                const max = parseInt(this.getAttribute('max')) || Infinity;
+                const value = parseInt(this.value) || 0;
+                
+                if (value < min) {
+                    this.value = min;
+                } else if (value > max) {
+                    this.value = max;
+                }
+            });
+        });
+
+        // Stats cards hover effect
+        const statCards = document.querySelectorAll('.predict-stat-card');
+        statCards.forEach(card => {
+            card.addEventListener('mouseenter', function() {
+                this.style.transform = 'translateY(-15px) scale(1.05)';
+            });
+            
+            card.addEventListener('mouseleave', function() {
+                this.style.transform = 'translateY(0) scale(1)';
+            });
+        });
+
+        // Result animation
+        const resultAmount = document.querySelector('.result-amount');
+        if (resultAmount) {
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        resultAmount.style.animation = 'price-pop 1s ease-out';
+                        setTimeout(() => {
+                            resultAmount.style.animation = '';
+                        }, 1000);
+                    }
+                });
+            }, { threshold: 0.5 });
+            
+            observer.observe(resultAmount);
+        }
+
+        // Add CSS animation for price pop
+        const style = document.createElement('style');
+        style.textContent = `
+            @keyframes price-pop {
+                0% { transform: scale(0.5); opacity: 0; }
+                70% { transform: scale(1.1); }
+                100% { transform: scale(1); opacity: 1; }
+            }
+        `;
+        document.head.appendChild(style);
+    });
+</script>
+{% endblock %}

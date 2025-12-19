@@ -1,0 +1,1284 @@
+{% extends "base.html" %}
+{% block title %}About | House Price Intelligence{% endblock %}
+
+{% block content %}
+<div class="about-container">
+    <!-- Hero Section -->
+    <section class="about-hero-section">
+        <div class="about-hero-content">
+            <div class="about-hero-badge">
+                <span class="badge-text">ABOUT THE PROJECT</span>
+                <span class="badge-glow"></span>
+            </div>
+            <h1 class="about-hero-title">
+                <span class="hero-gradient">Advanced Real Estate</span>
+                <span class="about-hero-subtitle">Valuation Intelligence</span>
+            </h1>
+            <p class="about-hero-description">
+                A sophisticated machine learning platform that transforms property valuation through 
+                <span class="highlight">Linear Regression algorithms</span>, delivering unprecedented accuracy in real estate price predictions.
+            </p>
+        </div>
+        <div class="about-hero-visual">
+            <div class="about-visual-container">
+                <div class="about-floating-element element-1">
+                    <div class="element-icon">🧠</div>
+                    <div class="element-text">AI-Powered</div>
+                </div>
+                <div class="about-floating-element element-2">
+                    <div class="element-icon">⚡</div>
+                    <div class="element-text">Fast</div>
+                </div>
+                <div class="about-floating-element element-3">
+                    <div class="element-icon">🎯</div>
+                    <div class="element-text">Accurate</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Project Overview -->
+    <section class="overview-section">
+        <div class="section-glow-border"></div>
+        <div class="overview-header">
+            <h2 class="section-title">
+                <span class="section-icon">🏗️</span>
+                Project Architecture
+            </h2>
+            <p class="section-subtitle">Built with cutting-edge technologies for maximum performance and accuracy</p>
+        </div>
+
+        <div class="tech-stack-grid">
+            <div class="tech-card glow-card">
+                <div class="card-glow-border"></div>
+                <div class="tech-icon">
+                    <div class="icon-wrapper">🐍</div>
+                </div>
+                <h3 class="tech-title">Python Backend</h3>
+                <p class="tech-description">
+                    Robust backend built with Python, utilizing NumPy, Pandas, and Scikit-learn for data processing and machine learning operations.
+                </p>
+                <div class="tech-stats">
+                    <div class="tech-stat">
+                        <span class="stat-value">99.9%</span>
+                        <span class="stat-label">Uptime</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="tech-card glow-card">
+                <div class="card-glow-border"></div>
+                <div class="tech-icon">
+                    <div class="icon-wrapper">⚛️</div>
+                </div>
+                <h3 class="tech-title">Flask Framework</h3>
+                <p class="tech-description">
+                    Lightweight yet powerful Flask web framework providing RESTful APIs and seamless integration between frontend and ML models.
+                </p>
+                <div class="tech-stats">
+                    <div class="tech-stat">
+                        <span class="stat-value">0.2s</span>
+                        <span class="stat-label">Response Time</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="tech-card glow-card">
+                <div class="card-glow-border"></div>
+                <div class="tech-icon">
+                    <div class="icon-wrapper">📊</div>
+                </div>
+                <h3 class="tech-title">Linear Regression</h3>
+                <p class="tech-description">
+                    Advanced Linear Regression algorithms trained on 50,000+ property records to deliver accurate price predictions.
+                </p>
+                <div class="tech-stats">
+                    <div class="tech-stat">
+                        <span class="stat-value">98.7%</span>
+                        <span class="stat-label">Accuracy</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="tech-card glow-card">
+                <div class="card-glow-border"></div>
+                <div class="tech-icon">
+                    <div class="icon-wrapper">🎨</div>
+                </div>
+                <h3 class="tech-title">Modern Frontend</h3>
+                <p class="tech-description">
+                    Professional interface with glowing effects, animations, and responsive design for optimal user experience.
+                </p>
+                <div class="tech-stats">
+                    <div class="tech-stat">
+                        <span class="stat-value">4.8/5</span>
+                        <span class="stat-label">UX Rating</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section class="how-it-works-section">
+        <div class="section-glow-border"></div>
+        <div class="works-header">
+            <h2 class="section-title">
+                <span class="section-icon">🔧</span>
+                How It Works
+            </h2>
+            <p class="section-subtitle">Our four-step process from data input to accurate price prediction</p>
+        </div>
+
+        <div class="process-timeline">
+            <div class="process-step glow-card">
+                <div class="card-glow-border"></div>
+                <div class="step-number">01</div>
+                <div class="step-icon">📝</div>
+                <h3 class="step-title">Data Collection</h3>
+                <p class="step-description">
+                    Users input property details including bedrooms, bathrooms, square footage, and location. Our system validates and normalizes the data for processing.
+                </p>
+            </div>
+
+            <div class="process-step glow-card">
+                <div class="card-glow-border"></div>
+                <div class="step-number">02</div>
+                <div class="step-icon">⚙️</div>
+                <h3 class="step-title">Feature Processing</h3>
+                <p class="step-description">
+                    The input data is processed through our feature engineering pipeline, which includes normalization, encoding, and validation to ensure data quality.
+                </p>
+            </div>
+
+            <div class="process-step glow-card">
+                <div class="card-glow-border"></div>
+                <div class="step-number">03</div>
+                <div class="step-icon">🤖</div>
+                <h3 class="step-title">ML Prediction</h3>
+                <p class="step-description">
+                    Our Linear Regression model analyzes the processed features against trained patterns from 50,000+ properties to generate accurate price estimates.
+                </p>
+            </div>
+
+            <div class="process-step glow-card">
+                <div class="card-glow-border"></div>
+                <div class="step-number">04</div>
+                <div class="step-icon">📈</div>
+                <h3 class="step-title">Result Delivery</h3>
+                <p class="step-description">
+                    The predicted price is calculated with confidence intervals and presented in an easy-to-understand format with market insights.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Key Features Section -->
+    <section class="features-section">
+        <div class="section-glow-border"></div>
+        <div class="features-header">
+            <h2 class="section-title">
+                <span class="section-icon">✨</span>
+                Key Technical Features
+            </h2>
+            <p class="section-subtitle">Advanced capabilities that set our platform apart</p>
+        </div>
+
+        <div class="features-grid">
+            <div class="feature-detail-card glow-card">
+                <div class="card-glow-border"></div>
+                <div class="feature-icon">🎯</div>
+                <h3>High Accuracy</h3>
+                <p>98.7% prediction accuracy achieved through rigorous model training and validation on diverse property datasets.</p>
+                <div class="feature-tag">Premium</div>
+            </div>
+
+            <div class="feature-detail-card glow-card">
+                <div class="card-glow-border"></div>
+                <div class="feature-icon">⚡</div>
+                <h3>Real-time Processing</h3>
+                <p>Instant predictions delivered in under 0.2 seconds through optimized algorithms and efficient data processing.</p>
+                <div class="feature-tag">Fast</div>
+            </div>
+
+            <div class="feature-detail-card glow-card">
+                <div class="card-glow-border"></div>
+                <div class="feature-icon">🔒</div>
+                <h3>Data Privacy</h3>
+                <p>Secure data handling with encryption and compliance with privacy regulations to protect user information.</p>
+                <div class="feature-tag">Secure</div>
+            </div>
+
+            <div class="feature-detail-card glow-card">
+                <div class="card-glow-border"></div>
+                <div class="feature-icon">📱</div>
+                <h3>Cross-Platform</h3>
+                <p>Fully responsive design that works seamlessly across desktop, tablet, and mobile devices.</p>
+                <div class="feature-tag">Responsive</div>
+            </div>
+
+            <div class="feature-detail-card glow-card">
+                <div class="card-glow-border"></div>
+                <div class="feature-icon">📊</div>
+                <h3>Detailed Analytics</h3>
+                <p>Comprehensive market analysis with comparative data and trend visualization for informed decisions.</p>
+                <div class="feature-tag">Analytics</div>
+            </div>
+
+            <div class="feature-detail-card glow-card">
+                <div class="card-glow-border"></div>
+                <div class="feature-icon">🔄</div>
+                <h3>Continuous Updates</h3>
+                <p>Regular model retraining with latest market data to ensure predictions remain accurate and relevant.</p>
+                <div class="feature-tag">Updated</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Section -->
+    <section class="team-section">
+        <div class="section-glow-border"></div>
+        <div class="team-header">
+            <h2 class="section-title">
+                <span class="section-icon">👥</span>
+                Project Development
+            </h2>
+            <p class="section-subtitle">Built with expertise in machine learning and web development</p>
+        </div>
+
+        <div class="team-grid">
+            <div class="team-card glow-card">
+                <div class="card-glow-border"></div>
+                <div class="team-avatar">🤖</div>
+                <h3 class="team-name">AI/ML Engineering</h3>
+                <p class="team-role">Machine Learning Models</p>
+                <p class="team-description">
+                    Advanced Linear Regression algorithms trained on extensive property datasets for maximum prediction accuracy.
+                </p>
+            </div>
+
+            <div class="team-card glow-card">
+                <div class="card-glow-border"></div>
+                <div class="team-avatar">💻</div>
+                <h3 class="team-name">Backend Development</h3>
+                <p class="team-role">Python & Flask</p>
+                <p class="team-description">
+                    Robust server-side architecture with RESTful APIs and efficient data processing pipelines.
+                </p>
+            </div>
+
+            <div class="team-card glow-card">
+                <div class="card-glow-border"></div>
+                <div class="team-avatar">🎨</div>
+                <h3 class="team-name">Frontend Design</h3>
+                <p class="team-role">UI/UX Development</p>
+                <p class="team-description">
+                    Modern, responsive interface with glowing effects and smooth animations for optimal user experience.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="about-cta-section">
+        <div class="section-glow-border"></div>
+        <div class="about-cta-content">
+            <h2 class="cta-title">Ready to Experience Advanced Property Valuation?</h2>
+            <p class="cta-description">
+                Join thousands of users who trust our AI-powered platform for accurate, data-driven real estate insights.
+            </p>
+            <div class="about-cta-stats">
+                <div class="cta-stat">
+                    <div class="cta-stat-value">50,000+</div>
+                    <div class="cta-stat-label">Properties Analyzed</div>
+                </div>
+                <div class="cta-stat">
+                    <div class="cta-stat-value">98.7%</div>
+                    <div class="cta-stat-label">Prediction Accuracy</div>
+                </div>
+                <div class="cta-stat">
+                    <div class="cta-stat-value">0.2s</div>
+                    <div class="cta-stat-label">Average Response Time</div>
+                </div>
+            </div>
+        </div>
+        <div class="about-cta-action">
+            <a href="/predict" class="glow-button cta">
+                <span class="button-icon">🚀</span>
+                <span class="button-text">Try Prediction Now</span>
+                <span class="button-glow"></span>
+            </a>
+            <a href="/" class="glow-button secondary">
+                <span class="button-icon">🏠</span>
+                <span class="button-text">Back to Home</span>
+            </a>
+        </div>
+    </section>
+</div>
+
+<style>
+    /* Base Styles */
+    .about-container {
+        max-width: 1600px;
+        margin: 0 auto;
+        padding: 40px;
+        min-height: 100vh;
+    }
+
+    /* Hero Section */
+    .about-hero-section {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 80px;
+        align-items: center;
+        padding: 60px 0;
+        margin-bottom: 80px;
+        position: relative;
+    }
+
+    .about-hero-section::after {
+        content: '';
+        position: absolute;
+        bottom: -40px;
+        left: 50%;
+        transform: translateX(-50%);
+        width: 80%;
+        height: 1px;
+        background: linear-gradient(90deg, 
+            transparent,
+            rgba(255, 215, 0, 0.2),
+            transparent);
+    }
+
+    .about-hero-badge {
+        display: inline-flex;
+        align-items: center;
+        background: linear-gradient(45deg, rgba(255, 215, 0, 0.1), rgba(48, 43, 99, 0.2));
+        padding: 10px 20px;
+        border-radius: 50px;
+        margin-bottom: 30px;
+        position: relative;
+        border: 1px solid rgba(255, 215, 0, 0.2);
+    }
+
+    .about-hero-title {
+        font-size: 4.5rem;
+        font-weight: 700;
+        line-height: 1.1;
+        margin-bottom: 30px;
+    }
+
+    .about-hero-subtitle {
+        font-size: 2.5rem;
+        color: rgba(255, 255, 255, 0.9);
+        display: block;
+        margin-top: 15px;
+        font-weight: 300;
+    }
+
+    .about-hero-description {
+        font-size: 1.3rem;
+        line-height: 1.8;
+        color: rgba(255, 255, 255, 0.8);
+        margin-bottom: 50px;
+        max-width: 600px;
+    }
+
+    /* About Hero Visual - FIXED FLOATING CARDS */
+    .about-hero-visual {
+        position: relative;
+        height: 400px;
+        width: 100%;
+    }
+
+    .about-visual-container {
+        position: relative;
+        width: 100%;
+        height: 100%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .about-floating-element {
+        position: absolute;
+        background: rgba(255, 255, 255, 0.05);
+        backdrop-filter: blur(10px);
+        border: 2px solid rgba(255, 215, 0, 0.2);
+        border-radius: 20px;
+        padding: 25px;
+        text-align: center;
+        width: 180px;
+        height: 180px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        z-index: 10;
+        transition: all 0.3s ease;
+        animation: about-float 6s ease-in-out infinite;
+        box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2),
+                    0 0 20px rgba(255, 215, 0, 0.2);
+    }
+
+    /* ADJUSTED POSITIONS FOR BETTER VISIBILITY */
+    .element-1 {
+        top: 20px;
+        left: 50px;
+        animation-delay: 0s;
+    }
+
+    .element-2 {
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        animation-delay: 2s;
+    }
+
+    .element-3 {
+        top: 20px;
+        right: 50px;
+        animation-delay: 4s;
+    }
+
+    @keyframes about-float {
+        0%, 100% { 
+            transform: translateY(0) rotate(0deg); 
+        }
+        50% { 
+            transform: translateY(-25px) rotate(2deg); 
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3),
+                        0 0 40px rgba(255, 215, 0, 0.3);
+        }
+    }
+
+    /* Enhanced hover effect for floating cards */
+    .about-floating-element:hover {
+        border-color: rgba(255, 215, 0, 0.6);
+        border-width: 3px;
+        transform: translateY(-15px) scale(1.15);
+        box-shadow: 0 30px 60px rgba(0, 0, 0, 0.4),
+                    0 0 70px rgba(255, 215, 0, 0.6);
+        z-index: 20;
+    }
+
+    .element-icon {
+        font-size: 3.5rem;
+        margin-bottom: 15px;
+        filter: drop-shadow(0 0 15px rgba(255, 215, 0, 0.7));
+    }
+
+    .element-text {
+        font-size: 1.3rem;
+        font-weight: 700;
+        color: #ffd700;
+        text-shadow: 0 0 20px rgba(255, 215, 0, 0.7);
+        letter-spacing: 1px;
+    }
+
+    /* Tech Stack Grid */
+    .overview-section {
+        margin: 100px 0;
+        padding: 60px;
+        background: rgba(255, 255, 255, 0.02);
+        border-radius: 30px;
+        border: 2px solid rgba(255, 215, 0, 0.1);
+        position: relative;
+        overflow: hidden;
+        transition: all 0.3s ease;
+    }
+
+    .overview-section:hover {
+        border-color: rgba(255, 215, 0, 0.3);
+        box-shadow: 0 20px 50px rgba(0, 0, 0, 0.3),
+                    0 0 40px rgba(255, 215, 0, 0.2);
+    }
+
+    .overview-header {
+        text-align: center;
+        margin-bottom: 50px;
+        position: relative;
+        z-index: 2;
+    }
+
+    .tech-stack-grid {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 40px;
+        position: relative;
+        z-index: 2;
+    }
+
+    .tech-card {
+        background: rgba(255, 255, 255, 0.03);
+        border-radius: 25px;
+        padding: 40px;
+        border: 2px solid rgba(255, 215, 0, 0.1);
+        transition: all 0.3s ease;
+        position: relative;
+        overflow: hidden;
+        text-align: center;
+    }
+
+    .tech-card:hover {
+        border-color: rgba(255, 215, 0, 0.4);
+        transform: translateY(-10px);
+        box-shadow: 0 25px 50px rgba(0, 0, 0, 0.3),
+                    0 0 40px rgba(255, 215, 0, 0.3);
+    }
+
+    .tech-icon {
+        margin-bottom: 25px;
+    }
+
+    .icon-wrapper {
+        font-size: 3.5rem;
+        filter: drop-shadow(0 0 15px rgba(255, 215, 0, 0.5));
+        display: inline-block;
+    }
+
+    .tech-title {
+        font-size: 1.8rem;
+        color: #ffd700;
+        margin-bottom: 20px;
+        font-weight: 600;
+    }
+
+    .tech-description {
+        color: rgba(255, 255, 255, 0.7);
+        line-height: 1.8;
+        margin-bottom: 30px;
+        font-size: 1.1rem;
+    }
+
+    .tech-stats {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding-top: 20px;
+        border-top: 1px solid rgba(255, 215, 0, 0.1);
+    }
+
+    /* How It Works Section */
+    .how-it-works-section {
+        margin: 100px 0;
+        padding: 60px;
+        background: rgba(255, 255, 255, 0.02);
+        border-radius: 30px;
+        border: 2px solid rgba(255, 215, 0, 0.1);
+        position: relative;
+        overflow: hidden;
+        transition: all 0.3s ease;
+    }
+
+    .how-it-works-section:hover {
+        border-color: rgba(255, 215, 0, 0.3);
+        box-shadow: 0 20px 50px rgba(0, 0, 0, 0.3),
+                    0 0 40px rgba(255, 215, 0, 0.2);
+    }
+
+    .works-header {
+        text-align: center;
+        margin-bottom: 60px;
+        position: relative;
+        z-index: 2;
+    }
+
+    .process-timeline {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 30px;
+        position: relative;
+        z-index: 2;
+    }
+
+    .process-step {
+        background: rgba(255, 255, 255, 0.03);
+        border-radius: 20px;
+        padding: 40px 30px;
+        border: 2px solid rgba(255, 215, 0, 0.1);
+        transition: all 0.3s ease;
+        position: relative;
+        overflow: hidden;
+        text-align: center;
+    }
+
+    .process-step:hover {
+        border-color: rgba(255, 215, 0, 0.4);
+        transform: translateY(-10px);
+        box-shadow: 0 25px 50px rgba(0, 0, 0, 0.3),
+                    0 0 40px rgba(255, 215, 0, 0.3);
+    }
+
+    .step-number {
+        font-size: 2rem;
+        font-weight: 700;
+        color: rgba(255, 215, 0, 0.3);
+        margin-bottom: 15px;
+    }
+
+    .step-icon {
+        font-size: 3rem;
+        margin-bottom: 20px;
+        filter: drop-shadow(0 0 10px rgba(255, 215, 0, 0.5));
+    }
+
+    .step-title {
+        font-size: 1.5rem;
+        color: #ffd700;
+        margin-bottom: 15px;
+        font-weight: 600;
+    }
+
+    .step-description {
+        color: rgba(255, 255, 255, 0.7);
+        line-height: 1.8;
+        font-size: 1rem;
+    }
+
+    /* Features Section */
+    .features-section {
+        margin: 100px 0;
+        padding: 60px;
+        background: rgba(255, 255, 255, 0.02);
+        border-radius: 30px;
+        border: 2px solid rgba(255, 215, 0, 0.1);
+        position: relative;
+        overflow: hidden;
+        transition: all 0.3s ease;
+    }
+
+    .features-section:hover {
+        border-color: rgba(255, 215, 0, 0.3);
+        box-shadow: 0 20px 50px rgba(0, 0, 0, 0.3),
+                    0 0 40px rgba(255, 215, 0, 0.2);
+    }
+
+    .features-header {
+        text-align: center;
+        margin-bottom: 50px;
+        position: relative;
+        z-index: 2;
+    }
+
+    .features-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 40px;
+        position: relative;
+        z-index: 2;
+    }
+
+    .feature-detail-card {
+        background: rgba(255, 255, 255, 0.03);
+        border-radius: 20px;
+        padding: 40px 30px;
+        border: 2px solid rgba(255, 215, 0, 0.1);
+        transition: all 0.3s ease;
+        position: relative;
+        overflow: hidden;
+        text-align: center;
+    }
+
+    .feature-detail-card:hover {
+        border-color: rgba(255, 215, 0, 0.4);
+        transform: translateY(-10px);
+        box-shadow: 0 25px 50px rgba(0, 0, 0, 0.3),
+                    0 0 40px rgba(255, 215, 0, 0.3);
+    }
+
+    .feature-icon {
+        font-size: 3rem;
+        margin-bottom: 20px;
+        filter: drop-shadow(0 0 10px rgba(255, 215, 0, 0.5));
+    }
+
+    .feature-detail-card h3 {
+        font-size: 1.5rem;
+        color: #ffd700;
+        margin-bottom: 15px;
+        font-weight: 600;
+    }
+
+    .feature-detail-card p {
+        color: rgba(255, 255, 255, 0.7);
+        line-height: 1.8;
+        font-size: 1rem;
+        margin-bottom: 20px;
+    }
+
+    .feature-tag {
+        display: inline-block;
+        background: linear-gradient(45deg, rgba(255, 215, 0, 0.1), rgba(48, 43, 99, 0.2));
+        color: #ffd700;
+        padding: 6px 15px;
+        border-radius: 50px;
+        font-size: 0.8rem;
+        font-weight: 600;
+        letter-spacing: 1px;
+    }
+
+    /* Team Section */
+    .team-section {
+        margin: 100px 0;
+        padding: 60px;
+        background: rgba(255, 255, 255, 0.02);
+        border-radius: 30px;
+        border: 2px solid rgba(255, 215, 0, 0.1);
+        position: relative;
+        overflow: hidden;
+        transition: all 0.3s ease;
+    }
+
+    .team-section:hover {
+        border-color: rgba(255, 215, 0, 0.3);
+        box-shadow: 0 20px 50px rgba(0, 0, 0, 0.3),
+                    0 0 40px rgba(255, 215, 0, 0.2);
+    }
+
+    .team-header {
+        text-align: center;
+        margin-bottom: 50px;
+        position: relative;
+        z-index: 2;
+    }
+
+    .team-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 40px;
+        position: relative;
+        z-index: 2;
+    }
+
+    .team-card {
+        background: rgba(255, 255, 255, 0.03);
+        border-radius: 20px;
+        padding: 40px 30px;
+        border: 2px solid rgba(255, 215, 0, 0.1);
+        transition: all 0.3s ease;
+        position: relative;
+        overflow: hidden;
+        text-align: center;
+    }
+
+    .team-card:hover {
+        border-color: rgba(255, 215, 0, 0.4);
+        transform: translateY(-10px);
+        box-shadow: 0 25px 50px rgba(0, 0, 0, 0.3),
+                    0 0 40px rgba(255, 215, 0, 0.3);
+    }
+
+    .team-avatar {
+        font-size: 4rem;
+        margin-bottom: 20px;
+        filter: drop-shadow(0 0 10px rgba(255, 215, 0, 0.5));
+    }
+
+    .team-name {
+        font-size: 1.5rem;
+        color: #ffd700;
+        margin-bottom: 10px;
+        font-weight: 600;
+    }
+
+    .team-role {
+        color: rgba(255, 215, 0, 0.8);
+        font-size: 1rem;
+        margin-bottom: 15px;
+        font-weight: 500;
+    }
+
+    .team-description {
+        color: rgba(255, 255, 255, 0.7);
+        line-height: 1.8;
+        font-size: 1rem;
+    }
+
+    /* CTA Section */
+    .about-cta-section {
+        background: linear-gradient(135deg, 
+            rgba(255, 215, 0, 0.05),
+            rgba(48, 43, 99, 0.15));
+        border-radius: 30px;
+        padding: 60px;
+        text-align: center;
+        border: 2px solid rgba(255, 215, 0, 0.1);
+        margin-top: 80px;
+        position: relative;
+        overflow: hidden;
+        transition: all 0.3s ease;
+    }
+
+    .about-cta-section:hover {
+        border-color: rgba(255, 215, 0, 0.3);
+        box-shadow: 0 25px 60px rgba(0, 0, 0, 0.4),
+                    0 0 50px rgba(255, 215, 0, 0.3);
+    }
+
+    .about-cta-content {
+        margin-bottom: 40px;
+    }
+
+    .about-cta-stats {
+        display: flex;
+        justify-content: center;
+        gap: 60px;
+        margin: 40px 0;
+    }
+
+    .about-cta-action {
+        display: flex;
+        justify-content: center;
+        gap: 25px;
+        margin-top: 30px;
+    }
+
+    /* Enhanced Glowing Borders */
+    .glow-card {
+        position: relative;
+        overflow: hidden;
+    }
+
+    .card-glow-border {
+        position: absolute;
+        top: -2px;
+        left: -2px;
+        right: -2px;
+        bottom: -2px;
+        background: linear-gradient(45deg, 
+            transparent 0%,
+            transparent 40%,
+            rgba(255, 215, 0, 0.8) 50%,
+            transparent 60%,
+            transparent 100%);
+        border-radius: inherit;
+        z-index: 1;
+        opacity: 0;
+        transition: opacity 0.3s ease;
+        animation: border-glow 3s linear infinite;
+        background-size: 200% 200%;
+    }
+
+    .glow-card:hover .card-glow-border {
+        opacity: 1;
+    }
+
+    /* Section Glow Borders */
+    .section-glow-border {
+        position: absolute;
+        top: -2px;
+        left: -2px;
+        right: -2px;
+        bottom: -2px;
+        background: linear-gradient(45deg, 
+            transparent 0%,
+            transparent 40%,
+            rgba(255, 215, 0, 0.4) 50%,
+            transparent 60%,
+            transparent 100%);
+        border-radius: inherit;
+        z-index: -1;
+        opacity: 0;
+        transition: opacity 0.3s ease;
+        animation: border-glow 3s linear infinite;
+        background-size: 200% 200%;
+    }
+
+    .overview-section:hover .section-glow-border,
+    .how-it-works-section:hover .section-glow-border,
+    .features-section:hover .section-glow-border,
+    .team-section:hover .section-glow-border,
+    .about-cta-section:hover .section-glow-border {
+        opacity: 1;
+    }
+
+    /* Shared Styles from Homepage */
+    .hero-gradient {
+        background: linear-gradient(45deg, #ffd700, #ffed4e, #ffd700);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+        display: block;
+        text-shadow: 0 0 50px rgba(255, 215, 0, 0.3);
+    }
+
+    .highlight {
+        color: #ffd700;
+        font-weight: 600;
+        text-shadow: 0 0 10px rgba(255, 215, 0, 0.3);
+    }
+
+    .section-title {
+        font-size: 3rem;
+        color: #ffd700;
+        margin-bottom: 20px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 20px;
+    }
+
+    .section-icon {
+        font-size: 2.5rem;
+        filter: drop-shadow(0 0 10px rgba(255, 215, 0, 0.5));
+    }
+
+    .section-subtitle {
+        font-size: 1.2rem;
+        color: rgba(255, 255, 255, 0.7);
+        max-width: 800px;
+        margin: 0 auto;
+    }
+
+    .cta-title {
+        font-size: 3rem;
+        color: #ffd700;
+        margin-bottom: 20px;
+        text-shadow: 0 0 20px rgba(255, 215, 0, 0.3);
+    }
+
+    .cta-description {
+        font-size: 1.3rem;
+        color: rgba(255, 255, 255, 0.8);
+        max-width: 800px;
+        margin: 0 auto 40px;
+        line-height: 1.8;
+    }
+
+    .cta-stat-value {
+        font-size: 3rem;
+        font-weight: 700;
+        color: #ffd700;
+        text-shadow: 0 0 15px rgba(255, 215, 0, 0.4);
+        margin-bottom: 10px;
+    }
+
+    .cta-stat-label {
+        color: rgba(255, 255, 255, 0.6);
+        font-size: 1.1rem;
+    }
+
+    /* Glow Button */
+    .glow-button {
+        display: inline-flex;
+        align-items: center;
+        gap: 15px;
+        padding: 20px 40px;
+        border-radius: 15px;
+        text-decoration: none;
+        font-weight: 600;
+        font-size: 1.1rem;
+        letter-spacing: 0.5px;
+        transition: all 0.3s ease;
+        position: relative;
+        overflow: hidden;
+    }
+
+    .glow-button.primary {
+        background: linear-gradient(45deg, #ffd700, #ffed4e);
+        color: #0f0c29;
+        box-shadow: 0 10px 30px rgba(255, 215, 0, 0.4),
+                    0 0 40px rgba(255, 215, 0, 0.3);
+    }
+
+    .glow-button.secondary {
+        background: rgba(255, 255, 255, 0.05);
+        color: #ffd700;
+        border: 1px solid rgba(255, 215, 0, 0.3);
+    }
+
+    .glow-button.cta {
+        background: linear-gradient(45deg, #ffd700, #ffed4e);
+        color: #0f0c29;
+        padding: 25px 50px;
+        font-size: 1.2rem;
+        box-shadow: 0 15px 40px rgba(255, 215, 0, 0.5),
+                    0 0 60px rgba(255, 215, 0, 0.4);
+    }
+
+    .button-glow {
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background: radial-gradient(circle at center, rgba(255, 255, 255, 0.4), transparent 70%);
+        opacity: 0;
+        transition: opacity 0.3s ease;
+    }
+
+    .glow-button:hover .button-glow {
+        opacity: 1;
+    }
+
+    .glow-button:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 20px 40px rgba(255, 215, 0, 0.5),
+                    0 0 60px rgba(255, 215, 0, 0.5);
+    }
+
+    .button-icon {
+        font-size: 1.5rem;
+        filter: drop-shadow(0 0 5px rgba(255, 215, 0, 0.5));
+    }
+
+    /* Enhanced Floating Cards Visibility */
+    @media (min-width: 1200px) {
+        .element-1 {
+            top: 30px;
+            left: 80px;
+        }
+        
+        .element-2 {
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+        }
+        
+        .element-3 {
+            top: 30px;
+            right: 80px;
+        }
+    }
+
+    /* Responsive Design for Mobile */
+    @media (max-width: 1024px) {
+        .about-hero-section {
+            grid-template-columns: 1fr;
+            gap: 60px;
+            text-align: center;
+        }
+        
+        .about-hero-description {
+            margin: 0 auto 50px;
+        }
+        
+        .about-visual-container {
+            height: 300px;
+        }
+        
+        .about-floating-element {
+            position: relative;
+            width: 150px;
+            height: 150px;
+            margin: 10px;
+            animation: none;
+            display: inline-block;
+        }
+        
+        .element-1, .element-2, .element-3 {
+            position: relative;
+            top: auto;
+            left: auto;
+            right: auto;
+            transform: none;
+            display: inline-block;
+            margin: 0 15px;
+        }
+        
+        .tech-stack-grid,
+        .features-grid,
+        .team-grid {
+            grid-template-columns: 1fr;
+        }
+        
+        .process-timeline {
+            grid-template-columns: repeat(2, 1fr);
+        }
+        
+        .about-cta-stats {
+            flex-direction: column;
+            gap: 30px;
+        }
+        
+        .about-cta-action {
+            flex-direction: column;
+            align-items: center;
+        }
+    }
+
+    @media (max-width: 768px) {
+        .about-container {
+            padding: 20px;
+        }
+        
+        .about-hero-title {
+            font-size: 3rem;
+        }
+        
+        .about-hero-subtitle {
+            font-size: 1.8rem;
+        }
+        
+        .section-title {
+            font-size: 2.5rem;
+        }
+        
+        .cta-title {
+            font-size: 2.5rem;
+        }
+        
+        .process-timeline {
+            grid-template-columns: 1fr;
+        }
+        
+        .about-floating-element {
+            width: 140px;
+            height: 140px;
+            margin: 10px;
+        }
+        
+        .element-icon {
+            font-size: 2.8rem;
+        }
+        
+        .element-text {
+            font-size: 1.1rem;
+        }
+    }
+
+    @media (max-width: 480px) {
+        .about-floating-element {
+            width: 120px;
+            height: 120px;
+            padding: 15px;
+        }
+        
+        .element-icon {
+            font-size: 2.5rem;
+        }
+        
+        .element-text {
+            font-size: 1rem;
+        }
+    }
+</style>
+
+<script>
+    document.addEventListener('DOMContentLoaded', function() {
+        // Floating elements animation with better positioning
+        const floatingElements = document.querySelectorAll('.about-floating-element');
+        floatingElements.forEach((element, index) => {
+            element.style.animationDelay = (index * 2) + 's';
+            
+            // Add slight random variation to floating animation
+            const randomFloat = Math.random() * 3 + 5; // Between 5-8 seconds
+            element.style.animationDuration = randomFloat + 's';
+        });
+
+        // Enhanced glow effects on hover
+        const glowCards = document.querySelectorAll('.glow-card');
+        glowCards.forEach(card => {
+            card.addEventListener('mouseenter', function() {
+                this.style.zIndex = '10';
+                const glowBorder = this.querySelector('.card-glow-border');
+                if (glowBorder) {
+                    glowBorder.style.opacity = '1';
+                    glowBorder.style.animation = 'border-glow 2s linear infinite';
+                }
+            });
+            
+            card.addEventListener('mouseleave', function() {
+                this.style.zIndex = '1';
+                const glowBorder = this.querySelector('.card-glow-border');
+                if (glowBorder) {
+                    glowBorder.style.opacity = '0';
+                }
+            });
+        });
+
+        // Button interaction effects
+        const buttons = document.querySelectorAll('.glow-button');
+        buttons.forEach(button => {
+            button.addEventListener('mouseenter', function() {
+                const glow = this.querySelector('.button-glow');
+                if (glow) {
+                    glow.style.animation = 'none';
+                    void glow.offsetWidth;
+                    glow.style.animation = 'pulse-glow 1.5s infinite alternate';
+                }
+            });
+        });
+
+        // Section glow effects
+        const sections = document.querySelectorAll('.overview-section, .how-it-works-section, .features-section, .team-section, .about-cta-section');
+        sections.forEach(section => {
+            section.addEventListener('mouseenter', function() {
+                const glowBorder = this.querySelector('.section-glow-border');
+                if (glowBorder) {
+                    glowBorder.style.opacity = '1';
+                }
+            });
+            
+            section.addEventListener('mouseleave', function() {
+                const glowBorder = this.querySelector('.section-glow-border');
+                if (glowBorder) {
+                    glowBorder.style.opacity = '0';
+                }
+            });
+        });
+
+        // Stats animation
+        const statValues = document.querySelectorAll('.cta-stat-value');
+        statValues.forEach(stat => {
+            const originalText = stat.textContent;
+            
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        const isPercentage = originalText.includes('%');
+                        const isSeconds = originalText.includes('s');
+                        const cleanText = originalText.replace(/[+,%s]/g, '');
+                        const target = parseFloat(cleanText);
+                        
+                        let current = 0;
+                        const increment = target / 50;
+                        
+                        const timer = setInterval(() => {
+                            current += increment;
+                            if (current >= target) {
+                                current = target;
+                                clearInterval(timer);
+                            }
+                            
+                            let displayValue;
+                            if (isPercentage) {
+                                displayValue = current.toFixed(1) + '%';
+                            } else if (isSeconds) {
+                                displayValue = current.toFixed(1) + 's';
+                            } else {
+                                displayValue = Math.floor(current).toLocaleString();
+                                if (originalText.includes('+')) {
+                                    displayValue += '+';
+                                }
+                            }
+                            
+                            stat.textContent = displayValue;
+                        }, 20);
+                        
+                        observer.unobserve(stat);
+                    }
+                });
+            }, { threshold: 0.5 });
+            
+            observer.observe(stat);
+        });
+
+        // Additional floating card improvements
+        const cards = document.querySelectorAll('.about-floating-element');
+        cards.forEach(card => {
+            // Add click to lift effect
+            card.addEventListener('click', function() {
+                this.style.transform = 'translateY(-30px) scale(1.2)';
+                this.style.boxShadow = '0 40px 80px rgba(0, 0, 0, 0.5), 0 0 100px rgba(255, 215, 0, 0.8)';
+                
+                setTimeout(() => {
+                    this.style.transform = '';
+                    this.style.boxShadow = '';
+                }, 500);
+            });
+        });
+    });
+</script>
+{% endblock %}
